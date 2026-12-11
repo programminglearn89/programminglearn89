@@ -1,7 +1,7 @@
 <div align="center" width="50">
 
-<img src="[https://github.com/SP-XD/SP-XD](https://github.com/programminglearn89)/blob/main/images/hellocoders_rounded.gif?raw=true" href="[https://github.com/sp-xd](https://github.com/programminglearn89)" alt="Hello Coders" width="60%"/> <br>
-<img src="[https://github.com/SP-XD/SP-XD](https://github.com/programminglearn89)/blob/main/images/dev-working_rounded.gif?raw=true" href="[https://github.com/programminglearn89](https://github.com/programminglearn89)" alt="Hussam Adel"  width="40%"/><br> 
+<img src="https://github.com/programminglearn89/blob/main/images/hellocoders_rounded.gif?raw=true" href="https://github.com/programminglearn89)" alt="Hello Coders" width="60%"/> <br>
+<img src="https://github.com/programminglearn89)/blob/main/images/dev-working_rounded.gif?raw=true" href="ttps://github.com/programminglearn89)" alt="Workspace"  width="40%"/><br> 
 
 <details>
 <p><strong> <summary>  Busy coding & Vibing to :   </summary> </strong></p>
